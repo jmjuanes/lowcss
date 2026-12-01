@@ -1824,6 +1824,836 @@
     border-radius: var(--radius-none);
 }
 
+/* outline-color */
+.outline-gray-50 {
+    outline-color: var(--color-gray-50);
+}
+.outline-gray-100 {
+    outline-color: var(--color-gray-100);
+}
+.outline-gray-200 {
+    outline-color: var(--color-gray-200);
+}
+.outline-gray-300 {
+    outline-color: var(--color-gray-300);
+}
+.outline-gray-400 {
+    outline-color: var(--color-gray-400);
+}
+.outline-gray-500 {
+    outline-color: var(--color-gray-500);
+}
+.outline-gray-600 {
+    outline-color: var(--color-gray-600);
+}
+.outline-gray-700 {
+    outline-color: var(--color-gray-700);
+}
+.outline-gray-800 {
+    outline-color: var(--color-gray-800);
+}
+.outline-gray-900 {
+    outline-color: var(--color-gray-900);
+}
+.outline-gray-950 {
+    outline-color: var(--color-gray-950);
+}
+.outline-slate-50 {
+    outline-color: var(--color-slate-50);
+}
+.outline-slate-100 {
+    outline-color: var(--color-slate-100);
+}
+.outline-slate-200 {
+    outline-color: var(--color-slate-200);
+}
+.outline-slate-300 {
+    outline-color: var(--color-slate-300);
+}
+.outline-slate-400 {
+    outline-color: var(--color-slate-400);
+}
+.outline-slate-500 {
+    outline-color: var(--color-slate-500);
+}
+.outline-slate-600 {
+    outline-color: var(--color-slate-600);
+}
+.outline-slate-700 {
+    outline-color: var(--color-slate-700);
+}
+.outline-slate-800 {
+    outline-color: var(--color-slate-800);
+}
+.outline-slate-900 {
+    outline-color: var(--color-slate-900);
+}
+.outline-slate-950 {
+    outline-color: var(--color-slate-950);
+}
+.outline-stone-50 {
+    outline-color: var(--color-stone-50);
+}
+.outline-stone-100 {
+    outline-color: var(--color-stone-100);
+}
+.outline-stone-200 {
+    outline-color: var(--color-stone-200);
+}
+.outline-stone-300 {
+    outline-color: var(--color-stone-300);
+}
+.outline-stone-400 {
+    outline-color: var(--color-stone-400);
+}
+.outline-stone-500 {
+    outline-color: var(--color-stone-500);
+}
+.outline-stone-600 {
+    outline-color: var(--color-stone-600);
+}
+.outline-stone-700 {
+    outline-color: var(--color-stone-700);
+}
+.outline-stone-800 {
+    outline-color: var(--color-stone-800);
+}
+.outline-stone-900 {
+    outline-color: var(--color-stone-900);
+}
+.outline-stone-950 {
+    outline-color: var(--color-stone-950);
+}
+.outline-red-50 {
+    outline-color: var(--color-red-50);
+}
+.outline-red-100 {
+    outline-color: var(--color-red-100);
+}
+.outline-red-200 {
+    outline-color: var(--color-red-200);
+}
+.outline-red-300 {
+    outline-color: var(--color-red-300);
+}
+.outline-red-400 {
+    outline-color: var(--color-red-400);
+}
+.outline-red-500 {
+    outline-color: var(--color-red-500);
+}
+.outline-red-600 {
+    outline-color: var(--color-red-600);
+}
+.outline-red-700 {
+    outline-color: var(--color-red-700);
+}
+.outline-red-800 {
+    outline-color: var(--color-red-800);
+}
+.outline-red-900 {
+    outline-color: var(--color-red-900);
+}
+.outline-red-950 {
+    outline-color: var(--color-red-950);
+}
+.outline-yellow-50 {
+    outline-color: var(--color-yellow-50);
+}
+.outline-yellow-100 {
+    outline-color: var(--color-yellow-100);
+}
+.outline-yellow-200 {
+    outline-color: var(--color-yellow-200);
+}
+.outline-yellow-300 {
+    outline-color: var(--color-yellow-300);
+}
+.outline-yellow-400 {
+    outline-color: var(--color-yellow-400);
+}
+.outline-yellow-500 {
+    outline-color: var(--color-yellow-500);
+}
+.outline-yellow-600 {
+    outline-color: var(--color-yellow-600);
+}
+.outline-yellow-700 {
+    outline-color: var(--color-yellow-700);
+}
+.outline-yellow-800 {
+    outline-color: var(--color-yellow-800);
+}
+.outline-yellow-900 {
+    outline-color: var(--color-yellow-900);
+}
+.outline-yellow-950 {
+    outline-color: var(--color-yellow-950);
+}
+.outline-green-50 {
+    outline-color: var(--color-green-50);
+}
+.outline-green-100 {
+    outline-color: var(--color-green-100);
+}
+.outline-green-200 {
+    outline-color: var(--color-green-200);
+}
+.outline-green-300 {
+    outline-color: var(--color-green-300);
+}
+.outline-green-400 {
+    outline-color: var(--color-green-400);
+}
+.outline-green-500 {
+    outline-color: var(--color-green-500);
+}
+.outline-green-600 {
+    outline-color: var(--color-green-600);
+}
+.outline-green-700 {
+    outline-color: var(--color-green-700);
+}
+.outline-green-800 {
+    outline-color: var(--color-green-800);
+}
+.outline-green-900 {
+    outline-color: var(--color-green-900);
+}
+.outline-green-950 {
+    outline-color: var(--color-green-950);
+}
+.outline-blue-50 {
+    outline-color: var(--color-blue-50);
+}
+.outline-blue-100 {
+    outline-color: var(--color-blue-100);
+}
+.outline-blue-200 {
+    outline-color: var(--color-blue-200);
+}
+.outline-blue-300 {
+    outline-color: var(--color-blue-300);
+}
+.outline-blue-400 {
+    outline-color: var(--color-blue-400);
+}
+.outline-blue-500 {
+    outline-color: var(--color-blue-500);
+}
+.outline-blue-600 {
+    outline-color: var(--color-blue-600);
+}
+.outline-blue-700 {
+    outline-color: var(--color-blue-700);
+}
+.outline-blue-800 {
+    outline-color: var(--color-blue-800);
+}
+.outline-blue-900 {
+    outline-color: var(--color-blue-900);
+}
+.outline-blue-950 {
+    outline-color: var(--color-blue-950);
+}
+.outline-violet-50 {
+    outline-color: var(--color-violet-50);
+}
+.outline-violet-100 {
+    outline-color: var(--color-violet-100);
+}
+.outline-violet-200 {
+    outline-color: var(--color-violet-200);
+}
+.outline-violet-300 {
+    outline-color: var(--color-violet-300);
+}
+.outline-violet-400 {
+    outline-color: var(--color-violet-400);
+}
+.outline-violet-500 {
+    outline-color: var(--color-violet-500);
+}
+.outline-violet-600 {
+    outline-color: var(--color-violet-600);
+}
+.outline-violet-700 {
+    outline-color: var(--color-violet-700);
+}
+.outline-violet-800 {
+    outline-color: var(--color-violet-800);
+}
+.outline-violet-900 {
+    outline-color: var(--color-violet-900);
+}
+.outline-violet-950 {
+    outline-color: var(--color-violet-950);
+}
+.outline-white {
+    outline-color: var(--color-white);
+}
+.outline-black {
+    outline-color: var(--color-black);
+}
+.outline-transparent {
+    outline-color: transparent;
+}
+.outline-current {
+    outline-color: currentColor;
+}
+.hover\:outline-gray-50:hover {
+    outline-color: var(--color-gray-50);
+}
+.hover\:outline-gray-100:hover {
+    outline-color: var(--color-gray-100);
+}
+.hover\:outline-gray-200:hover {
+    outline-color: var(--color-gray-200);
+}
+.hover\:outline-gray-300:hover {
+    outline-color: var(--color-gray-300);
+}
+.hover\:outline-gray-400:hover {
+    outline-color: var(--color-gray-400);
+}
+.hover\:outline-gray-500:hover {
+    outline-color: var(--color-gray-500);
+}
+.hover\:outline-gray-600:hover {
+    outline-color: var(--color-gray-600);
+}
+.hover\:outline-gray-700:hover {
+    outline-color: var(--color-gray-700);
+}
+.hover\:outline-gray-800:hover {
+    outline-color: var(--color-gray-800);
+}
+.hover\:outline-gray-900:hover {
+    outline-color: var(--color-gray-900);
+}
+.hover\:outline-gray-950:hover {
+    outline-color: var(--color-gray-950);
+}
+.hover\:outline-slate-50:hover {
+    outline-color: var(--color-slate-50);
+}
+.hover\:outline-slate-100:hover {
+    outline-color: var(--color-slate-100);
+}
+.hover\:outline-slate-200:hover {
+    outline-color: var(--color-slate-200);
+}
+.hover\:outline-slate-300:hover {
+    outline-color: var(--color-slate-300);
+}
+.hover\:outline-slate-400:hover {
+    outline-color: var(--color-slate-400);
+}
+.hover\:outline-slate-500:hover {
+    outline-color: var(--color-slate-500);
+}
+.hover\:outline-slate-600:hover {
+    outline-color: var(--color-slate-600);
+}
+.hover\:outline-slate-700:hover {
+    outline-color: var(--color-slate-700);
+}
+.hover\:outline-slate-800:hover {
+    outline-color: var(--color-slate-800);
+}
+.hover\:outline-slate-900:hover {
+    outline-color: var(--color-slate-900);
+}
+.hover\:outline-slate-950:hover {
+    outline-color: var(--color-slate-950);
+}
+.hover\:outline-stone-50:hover {
+    outline-color: var(--color-stone-50);
+}
+.hover\:outline-stone-100:hover {
+    outline-color: var(--color-stone-100);
+}
+.hover\:outline-stone-200:hover {
+    outline-color: var(--color-stone-200);
+}
+.hover\:outline-stone-300:hover {
+    outline-color: var(--color-stone-300);
+}
+.hover\:outline-stone-400:hover {
+    outline-color: var(--color-stone-400);
+}
+.hover\:outline-stone-500:hover {
+    outline-color: var(--color-stone-500);
+}
+.hover\:outline-stone-600:hover {
+    outline-color: var(--color-stone-600);
+}
+.hover\:outline-stone-700:hover {
+    outline-color: var(--color-stone-700);
+}
+.hover\:outline-stone-800:hover {
+    outline-color: var(--color-stone-800);
+}
+.hover\:outline-stone-900:hover {
+    outline-color: var(--color-stone-900);
+}
+.hover\:outline-stone-950:hover {
+    outline-color: var(--color-stone-950);
+}
+.hover\:outline-red-50:hover {
+    outline-color: var(--color-red-50);
+}
+.hover\:outline-red-100:hover {
+    outline-color: var(--color-red-100);
+}
+.hover\:outline-red-200:hover {
+    outline-color: var(--color-red-200);
+}
+.hover\:outline-red-300:hover {
+    outline-color: var(--color-red-300);
+}
+.hover\:outline-red-400:hover {
+    outline-color: var(--color-red-400);
+}
+.hover\:outline-red-500:hover {
+    outline-color: var(--color-red-500);
+}
+.hover\:outline-red-600:hover {
+    outline-color: var(--color-red-600);
+}
+.hover\:outline-red-700:hover {
+    outline-color: var(--color-red-700);
+}
+.hover\:outline-red-800:hover {
+    outline-color: var(--color-red-800);
+}
+.hover\:outline-red-900:hover {
+    outline-color: var(--color-red-900);
+}
+.hover\:outline-red-950:hover {
+    outline-color: var(--color-red-950);
+}
+.hover\:outline-yellow-50:hover {
+    outline-color: var(--color-yellow-50);
+}
+.hover\:outline-yellow-100:hover {
+    outline-color: var(--color-yellow-100);
+}
+.hover\:outline-yellow-200:hover {
+    outline-color: var(--color-yellow-200);
+}
+.hover\:outline-yellow-300:hover {
+    outline-color: var(--color-yellow-300);
+}
+.hover\:outline-yellow-400:hover {
+    outline-color: var(--color-yellow-400);
+}
+.hover\:outline-yellow-500:hover {
+    outline-color: var(--color-yellow-500);
+}
+.hover\:outline-yellow-600:hover {
+    outline-color: var(--color-yellow-600);
+}
+.hover\:outline-yellow-700:hover {
+    outline-color: var(--color-yellow-700);
+}
+.hover\:outline-yellow-800:hover {
+    outline-color: var(--color-yellow-800);
+}
+.hover\:outline-yellow-900:hover {
+    outline-color: var(--color-yellow-900);
+}
+.hover\:outline-yellow-950:hover {
+    outline-color: var(--color-yellow-950);
+}
+.hover\:outline-green-50:hover {
+    outline-color: var(--color-green-50);
+}
+.hover\:outline-green-100:hover {
+    outline-color: var(--color-green-100);
+}
+.hover\:outline-green-200:hover {
+    outline-color: var(--color-green-200);
+}
+.hover\:outline-green-300:hover {
+    outline-color: var(--color-green-300);
+}
+.hover\:outline-green-400:hover {
+    outline-color: var(--color-green-400);
+}
+.hover\:outline-green-500:hover {
+    outline-color: var(--color-green-500);
+}
+.hover\:outline-green-600:hover {
+    outline-color: var(--color-green-600);
+}
+.hover\:outline-green-700:hover {
+    outline-color: var(--color-green-700);
+}
+.hover\:outline-green-800:hover {
+    outline-color: var(--color-green-800);
+}
+.hover\:outline-green-900:hover {
+    outline-color: var(--color-green-900);
+}
+.hover\:outline-green-950:hover {
+    outline-color: var(--color-green-950);
+}
+.hover\:outline-blue-50:hover {
+    outline-color: var(--color-blue-50);
+}
+.hover\:outline-blue-100:hover {
+    outline-color: var(--color-blue-100);
+}
+.hover\:outline-blue-200:hover {
+    outline-color: var(--color-blue-200);
+}
+.hover\:outline-blue-300:hover {
+    outline-color: var(--color-blue-300);
+}
+.hover\:outline-blue-400:hover {
+    outline-color: var(--color-blue-400);
+}
+.hover\:outline-blue-500:hover {
+    outline-color: var(--color-blue-500);
+}
+.hover\:outline-blue-600:hover {
+    outline-color: var(--color-blue-600);
+}
+.hover\:outline-blue-700:hover {
+    outline-color: var(--color-blue-700);
+}
+.hover\:outline-blue-800:hover {
+    outline-color: var(--color-blue-800);
+}
+.hover\:outline-blue-900:hover {
+    outline-color: var(--color-blue-900);
+}
+.hover\:outline-blue-950:hover {
+    outline-color: var(--color-blue-950);
+}
+.hover\:outline-violet-50:hover {
+    outline-color: var(--color-violet-50);
+}
+.hover\:outline-violet-100:hover {
+    outline-color: var(--color-violet-100);
+}
+.hover\:outline-violet-200:hover {
+    outline-color: var(--color-violet-200);
+}
+.hover\:outline-violet-300:hover {
+    outline-color: var(--color-violet-300);
+}
+.hover\:outline-violet-400:hover {
+    outline-color: var(--color-violet-400);
+}
+.hover\:outline-violet-500:hover {
+    outline-color: var(--color-violet-500);
+}
+.hover\:outline-violet-600:hover {
+    outline-color: var(--color-violet-600);
+}
+.hover\:outline-violet-700:hover {
+    outline-color: var(--color-violet-700);
+}
+.hover\:outline-violet-800:hover {
+    outline-color: var(--color-violet-800);
+}
+.hover\:outline-violet-900:hover {
+    outline-color: var(--color-violet-900);
+}
+.hover\:outline-violet-950:hover {
+    outline-color: var(--color-violet-950);
+}
+.hover\:outline-white:hover {
+    outline-color: var(--color-white);
+}
+.hover\:outline-black:hover {
+    outline-color: var(--color-black);
+}
+.hover\:outline-transparent:hover {
+    outline-color: transparent;
+}
+.hover\:outline-current:hover {
+    outline-color: currentColor;
+}
+.focus\:outline-gray-50:focus {
+    outline-color: var(--color-gray-50);
+}
+.focus\:outline-gray-100:focus {
+    outline-color: var(--color-gray-100);
+}
+.focus\:outline-gray-200:focus {
+    outline-color: var(--color-gray-200);
+}
+.focus\:outline-gray-300:focus {
+    outline-color: var(--color-gray-300);
+}
+.focus\:outline-gray-400:focus {
+    outline-color: var(--color-gray-400);
+}
+.focus\:outline-gray-500:focus {
+    outline-color: var(--color-gray-500);
+}
+.focus\:outline-gray-600:focus {
+    outline-color: var(--color-gray-600);
+}
+.focus\:outline-gray-700:focus {
+    outline-color: var(--color-gray-700);
+}
+.focus\:outline-gray-800:focus {
+    outline-color: var(--color-gray-800);
+}
+.focus\:outline-gray-900:focus {
+    outline-color: var(--color-gray-900);
+}
+.focus\:outline-gray-950:focus {
+    outline-color: var(--color-gray-950);
+}
+.focus\:outline-slate-50:focus {
+    outline-color: var(--color-slate-50);
+}
+.focus\:outline-slate-100:focus {
+    outline-color: var(--color-slate-100);
+}
+.focus\:outline-slate-200:focus {
+    outline-color: var(--color-slate-200);
+}
+.focus\:outline-slate-300:focus {
+    outline-color: var(--color-slate-300);
+}
+.focus\:outline-slate-400:focus {
+    outline-color: var(--color-slate-400);
+}
+.focus\:outline-slate-500:focus {
+    outline-color: var(--color-slate-500);
+}
+.focus\:outline-slate-600:focus {
+    outline-color: var(--color-slate-600);
+}
+.focus\:outline-slate-700:focus {
+    outline-color: var(--color-slate-700);
+}
+.focus\:outline-slate-800:focus {
+    outline-color: var(--color-slate-800);
+}
+.focus\:outline-slate-900:focus {
+    outline-color: var(--color-slate-900);
+}
+.focus\:outline-slate-950:focus {
+    outline-color: var(--color-slate-950);
+}
+.focus\:outline-stone-50:focus {
+    outline-color: var(--color-stone-50);
+}
+.focus\:outline-stone-100:focus {
+    outline-color: var(--color-stone-100);
+}
+.focus\:outline-stone-200:focus {
+    outline-color: var(--color-stone-200);
+}
+.focus\:outline-stone-300:focus {
+    outline-color: var(--color-stone-300);
+}
+.focus\:outline-stone-400:focus {
+    outline-color: var(--color-stone-400);
+}
+.focus\:outline-stone-500:focus {
+    outline-color: var(--color-stone-500);
+}
+.focus\:outline-stone-600:focus {
+    outline-color: var(--color-stone-600);
+}
+.focus\:outline-stone-700:focus {
+    outline-color: var(--color-stone-700);
+}
+.focus\:outline-stone-800:focus {
+    outline-color: var(--color-stone-800);
+}
+.focus\:outline-stone-900:focus {
+    outline-color: var(--color-stone-900);
+}
+.focus\:outline-stone-950:focus {
+    outline-color: var(--color-stone-950);
+}
+.focus\:outline-red-50:focus {
+    outline-color: var(--color-red-50);
+}
+.focus\:outline-red-100:focus {
+    outline-color: var(--color-red-100);
+}
+.focus\:outline-red-200:focus {
+    outline-color: var(--color-red-200);
+}
+.focus\:outline-red-300:focus {
+    outline-color: var(--color-red-300);
+}
+.focus\:outline-red-400:focus {
+    outline-color: var(--color-red-400);
+}
+.focus\:outline-red-500:focus {
+    outline-color: var(--color-red-500);
+}
+.focus\:outline-red-600:focus {
+    outline-color: var(--color-red-600);
+}
+.focus\:outline-red-700:focus {
+    outline-color: var(--color-red-700);
+}
+.focus\:outline-red-800:focus {
+    outline-color: var(--color-red-800);
+}
+.focus\:outline-red-900:focus {
+    outline-color: var(--color-red-900);
+}
+.focus\:outline-red-950:focus {
+    outline-color: var(--color-red-950);
+}
+.focus\:outline-yellow-50:focus {
+    outline-color: var(--color-yellow-50);
+}
+.focus\:outline-yellow-100:focus {
+    outline-color: var(--color-yellow-100);
+}
+.focus\:outline-yellow-200:focus {
+    outline-color: var(--color-yellow-200);
+}
+.focus\:outline-yellow-300:focus {
+    outline-color: var(--color-yellow-300);
+}
+.focus\:outline-yellow-400:focus {
+    outline-color: var(--color-yellow-400);
+}
+.focus\:outline-yellow-500:focus {
+    outline-color: var(--color-yellow-500);
+}
+.focus\:outline-yellow-600:focus {
+    outline-color: var(--color-yellow-600);
+}
+.focus\:outline-yellow-700:focus {
+    outline-color: var(--color-yellow-700);
+}
+.focus\:outline-yellow-800:focus {
+    outline-color: var(--color-yellow-800);
+}
+.focus\:outline-yellow-900:focus {
+    outline-color: var(--color-yellow-900);
+}
+.focus\:outline-yellow-950:focus {
+    outline-color: var(--color-yellow-950);
+}
+.focus\:outline-green-50:focus {
+    outline-color: var(--color-green-50);
+}
+.focus\:outline-green-100:focus {
+    outline-color: var(--color-green-100);
+}
+.focus\:outline-green-200:focus {
+    outline-color: var(--color-green-200);
+}
+.focus\:outline-green-300:focus {
+    outline-color: var(--color-green-300);
+}
+.focus\:outline-green-400:focus {
+    outline-color: var(--color-green-400);
+}
+.focus\:outline-green-500:focus {
+    outline-color: var(--color-green-500);
+}
+.focus\:outline-green-600:focus {
+    outline-color: var(--color-green-600);
+}
+.focus\:outline-green-700:focus {
+    outline-color: var(--color-green-700);
+}
+.focus\:outline-green-800:focus {
+    outline-color: var(--color-green-800);
+}
+.focus\:outline-green-900:focus {
+    outline-color: var(--color-green-900);
+}
+.focus\:outline-green-950:focus {
+    outline-color: var(--color-green-950);
+}
+.focus\:outline-blue-50:focus {
+    outline-color: var(--color-blue-50);
+}
+.focus\:outline-blue-100:focus {
+    outline-color: var(--color-blue-100);
+}
+.focus\:outline-blue-200:focus {
+    outline-color: var(--color-blue-200);
+}
+.focus\:outline-blue-300:focus {
+    outline-color: var(--color-blue-300);
+}
+.focus\:outline-blue-400:focus {
+    outline-color: var(--color-blue-400);
+}
+.focus\:outline-blue-500:focus {
+    outline-color: var(--color-blue-500);
+}
+.focus\:outline-blue-600:focus {
+    outline-color: var(--color-blue-600);
+}
+.focus\:outline-blue-700:focus {
+    outline-color: var(--color-blue-700);
+}
+.focus\:outline-blue-800:focus {
+    outline-color: var(--color-blue-800);
+}
+.focus\:outline-blue-900:focus {
+    outline-color: var(--color-blue-900);
+}
+.focus\:outline-blue-950:focus {
+    outline-color: var(--color-blue-950);
+}
+.focus\:outline-violet-50:focus {
+    outline-color: var(--color-violet-50);
+}
+.focus\:outline-violet-100:focus {
+    outline-color: var(--color-violet-100);
+}
+.focus\:outline-violet-200:focus {
+    outline-color: var(--color-violet-200);
+}
+.focus\:outline-violet-300:focus {
+    outline-color: var(--color-violet-300);
+}
+.focus\:outline-violet-400:focus {
+    outline-color: var(--color-violet-400);
+}
+.focus\:outline-violet-500:focus {
+    outline-color: var(--color-violet-500);
+}
+.focus\:outline-violet-600:focus {
+    outline-color: var(--color-violet-600);
+}
+.focus\:outline-violet-700:focus {
+    outline-color: var(--color-violet-700);
+}
+.focus\:outline-violet-800:focus {
+    outline-color: var(--color-violet-800);
+}
+.focus\:outline-violet-900:focus {
+    outline-color: var(--color-violet-900);
+}
+.focus\:outline-violet-950:focus {
+    outline-color: var(--color-violet-950);
+}
+.focus\:outline-white:focus {
+    outline-color: var(--color-white);
+}
+.focus\:outline-black:focus {
+    outline-color: var(--color-black);
+}
+.focus\:outline-transparent:focus {
+    outline-color: transparent;
+}
+.focus\:outline-current:focus {
+    outline-color: currentColor;
+}
+
 /* outline-width */
 .outline-0 {
     outline-width: var(--border-width-0);

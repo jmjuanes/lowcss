@@ -342,6 +342,109 @@ Utilities to set the border-radius property of the element.
 | `.rounded-full` | `border-radius: var(--radius-full);` |
 | `.rounded-none` | `border-radius: var(--radius-none);` |
 
+### outline-color
+
+Utilities to set the outline-color property of the element.
+
+- **CSS properties:** `outline-color`
+- **Variants:** `hover`, `focus` (in addition to the base class)
+- **MDN:** https://developer.mozilla.org/en-US/docs/Web/CSS/outline-color
+
+| Class | CSS |
+| --- | --- |
+| `.outline-gray-50` | `outline-color: var(--color-gray-50);` |
+| `.outline-gray-100` | `outline-color: var(--color-gray-100);` |
+| `.outline-gray-200` | `outline-color: var(--color-gray-200);` |
+| `.outline-gray-300` | `outline-color: var(--color-gray-300);` |
+| `.outline-gray-400` | `outline-color: var(--color-gray-400);` |
+| `.outline-gray-500` | `outline-color: var(--color-gray-500);` |
+| `.outline-gray-600` | `outline-color: var(--color-gray-600);` |
+| `.outline-gray-700` | `outline-color: var(--color-gray-700);` |
+| `.outline-gray-800` | `outline-color: var(--color-gray-800);` |
+| `.outline-gray-900` | `outline-color: var(--color-gray-900);` |
+| `.outline-gray-950` | `outline-color: var(--color-gray-950);` |
+| `.outline-slate-50` | `outline-color: var(--color-slate-50);` |
+| `.outline-slate-100` | `outline-color: var(--color-slate-100);` |
+| `.outline-slate-200` | `outline-color: var(--color-slate-200);` |
+| `.outline-slate-300` | `outline-color: var(--color-slate-300);` |
+| `.outline-slate-400` | `outline-color: var(--color-slate-400);` |
+| `.outline-slate-500` | `outline-color: var(--color-slate-500);` |
+| `.outline-slate-600` | `outline-color: var(--color-slate-600);` |
+| `.outline-slate-700` | `outline-color: var(--color-slate-700);` |
+| `.outline-slate-800` | `outline-color: var(--color-slate-800);` |
+| `.outline-slate-900` | `outline-color: var(--color-slate-900);` |
+| `.outline-slate-950` | `outline-color: var(--color-slate-950);` |
+| `.outline-stone-50` | `outline-color: var(--color-stone-50);` |
+| `.outline-stone-100` | `outline-color: var(--color-stone-100);` |
+| `.outline-stone-200` | `outline-color: var(--color-stone-200);` |
+| `.outline-stone-300` | `outline-color: var(--color-stone-300);` |
+| `.outline-stone-400` | `outline-color: var(--color-stone-400);` |
+| `.outline-stone-500` | `outline-color: var(--color-stone-500);` |
+| `.outline-stone-600` | `outline-color: var(--color-stone-600);` |
+| `.outline-stone-700` | `outline-color: var(--color-stone-700);` |
+| `.outline-stone-800` | `outline-color: var(--color-stone-800);` |
+| `.outline-stone-900` | `outline-color: var(--color-stone-900);` |
+| `.outline-stone-950` | `outline-color: var(--color-stone-950);` |
+| `.outline-red-50` | `outline-color: var(--color-red-50);` |
+| `.outline-red-100` | `outline-color: var(--color-red-100);` |
+| `.outline-red-200` | `outline-color: var(--color-red-200);` |
+| `.outline-red-300` | `outline-color: var(--color-red-300);` |
+| `.outline-red-400` | `outline-color: var(--color-red-400);` |
+| `.outline-red-500` | `outline-color: var(--color-red-500);` |
+| `.outline-red-600` | `outline-color: var(--color-red-600);` |
+| `.outline-red-700` | `outline-color: var(--color-red-700);` |
+| `.outline-red-800` | `outline-color: var(--color-red-800);` |
+| `.outline-red-900` | `outline-color: var(--color-red-900);` |
+| `.outline-red-950` | `outline-color: var(--color-red-950);` |
+| `.outline-yellow-50` | `outline-color: var(--color-yellow-50);` |
+| `.outline-yellow-100` | `outline-color: var(--color-yellow-100);` |
+| `.outline-yellow-200` | `outline-color: var(--color-yellow-200);` |
+| `.outline-yellow-300` | `outline-color: var(--color-yellow-300);` |
+| `.outline-yellow-400` | `outline-color: var(--color-yellow-400);` |
+| `.outline-yellow-500` | `outline-color: var(--color-yellow-500);` |
+| `.outline-yellow-600` | `outline-color: var(--color-yellow-600);` |
+| `.outline-yellow-700` | `outline-color: var(--color-yellow-700);` |
+| `.outline-yellow-800` | `outline-color: var(--color-yellow-800);` |
+| `.outline-yellow-900` | `outline-color: var(--color-yellow-900);` |
+| `.outline-yellow-950` | `outline-color: var(--color-yellow-950);` |
+| `.outline-green-50` | `outline-color: var(--color-green-50);` |
+| `.outline-green-100` | `outline-color: var(--color-green-100);` |
+| `.outline-green-200` | `outline-color: var(--color-green-200);` |
+| `.outline-green-300` | `outline-color: var(--color-green-300);` |
+| `.outline-green-400` | `outline-color: var(--color-green-400);` |
+| `.outline-green-500` | `outline-color: var(--color-green-500);` |
+| `.outline-green-600` | `outline-color: var(--color-green-600);` |
+| `.outline-green-700` | `outline-color: var(--color-green-700);` |
+| `.outline-green-800` | `outline-color: var(--color-green-800);` |
+| `.outline-green-900` | `outline-color: var(--color-green-900);` |
+| `.outline-green-950` | `outline-color: var(--color-green-950);` |
+| `.outline-blue-50` | `outline-color: var(--color-blue-50);` |
+| `.outline-blue-100` | `outline-color: var(--color-blue-100);` |
+| `.outline-blue-200` | `outline-color: var(--color-blue-200);` |
+| `.outline-blue-300` | `outline-color: var(--color-blue-300);` |
+| `.outline-blue-400` | `outline-color: var(--color-blue-400);` |
+| `.outline-blue-500` | `outline-color: var(--color-blue-500);` |
+| `.outline-blue-600` | `outline-color: var(--color-blue-600);` |
+| `.outline-blue-700` | `outline-color: var(--color-blue-700);` |
+| `.outline-blue-800` | `outline-color: var(--color-blue-800);` |
+| `.outline-blue-900` | `outline-color: var(--color-blue-900);` |
+| `.outline-blue-950` | `outline-color: var(--color-blue-950);` |
+| `.outline-violet-50` | `outline-color: var(--color-violet-50);` |
+| `.outline-violet-100` | `outline-color: var(--color-violet-100);` |
+| `.outline-violet-200` | `outline-color: var(--color-violet-200);` |
+| `.outline-violet-300` | `outline-color: var(--color-violet-300);` |
+| `.outline-violet-400` | `outline-color: var(--color-violet-400);` |
+| `.outline-violet-500` | `outline-color: var(--color-violet-500);` |
+| `.outline-violet-600` | `outline-color: var(--color-violet-600);` |
+| `.outline-violet-700` | `outline-color: var(--color-violet-700);` |
+| `.outline-violet-800` | `outline-color: var(--color-violet-800);` |
+| `.outline-violet-900` | `outline-color: var(--color-violet-900);` |
+| `.outline-violet-950` | `outline-color: var(--color-violet-950);` |
+| `.outline-white` | `outline-color: var(--color-white);` |
+| `.outline-black` | `outline-color: var(--color-black);` |
+| `.outline-transparent` | `outline-color: transparent;` |
+| `.outline-current` | `outline-color: currentColor;` |
+
 ### outline-width
 
 Utilities to set the outline-width property of the element.
