@@ -445,6 +445,22 @@ Utilities to set the outline-color property of the element.
 | `.outline-transparent` | `outline-color: transparent;` |
 | `.outline-current` | `outline-color: currentColor;` |
 
+### outline-offset
+
+Utilities to set the outline-offset property of the element.
+
+- **CSS properties:** `outline-offset`
+- **MDN:** https://developer.mozilla.org/en-US/docs/Web/CSS/outline-offset
+
+| Class | CSS |
+| --- | --- |
+| `.outline-offset-0` | `outline-offset: var(--border-width-0);` |
+| `.outline-offset-1` | `outline-offset: var(--border-width-1);` |
+| `.outline-offset-2` | `outline-offset: var(--border-width-2);` |
+| `.outline-offset-4` | `outline-offset: var(--border-width-4);` |
+| `.outline-offset-6` | `outline-offset: var(--border-width-6);` |
+| `.outline-offset-8` | `outline-offset: var(--border-width-8);` |
+
 ### outline-width
 
 Utilities to set the outline-width property of the element.
